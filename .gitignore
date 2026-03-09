@@ -1,0 +1,6 @@
+# Credenciais - NUNCA commitar
+.env
+
+# Sistema
+.DS_Store
+*.swp
